@@ -11,8 +11,6 @@ Work-in-progress `Mu-Silicium` UEFI port files and patches for the **Xiaomi 15 U
 - `meta/COMMIT.txt` — Base `Mu-Silicium` commit hash (`8c9db110c7676e63c0ced63fe86815028ad84793`)
 - `meta/submodules.txt` — Recursive submodule status at build time
 
-> Built boot images (`xuanyuan_uefi_boot.img` and `SHA256SUMS`) from `~/xuanyuan-musilicium-pkg/artifacts/` are intended for **GitHub Releases** rather than tracked directly in Git.
-
 ## Current Boot Status
 - **Bootloader & UEFI:** Unlocked bootloader; `Mu-xuanyuan.img` builds and reaches the UEFI / boot menu.
 - **External USB Booting:** Testing a GPT + FAT32 USB drive with `\EFI\BOOT\BOOTAA64.EFI` (ARM64 WinPE and Alpine `bootaa64.efi`) currently goes to a black screen briefly and returns to the boot menu.
