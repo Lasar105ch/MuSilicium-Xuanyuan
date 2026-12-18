@@ -5,7 +5,6 @@ Work-in-progress `Mu-Silicium` UEFI port files and patches for the **Xiaomi 15 U
 ## Files
 
 **Mu-xuanyuan.img** is the normal Mu-Silicium image with the **broken USB Driver** (will be fixed in the future).
--
 **SiliciumXNU_Xuanyuan.img** is a Mu-Silicium image with the **XNU LOADER** preloaded in the image that allows for booting HackiOS/HakiOS!
 
 
