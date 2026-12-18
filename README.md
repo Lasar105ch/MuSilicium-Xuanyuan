@@ -3,8 +3,10 @@
 Work-in-progress `Mu-Silicium` UEFI port files and patches for the **Xiaomi 15 Ultra** (codename `xuanyuan`, Qualcomm Snapdragon 8 Elite / `sm8750`).
 
 ## Files
-Mu-xuanyuan.img is the normal Mu-Silicium image with the broken USB Driver (will be fixed in the future)
-SiliciumXNU_Xuanyuan.img is a Mu-Silicium image with the XNU LOADER preloaded in the image that allows for booting HackiOS/HakiOS!
+
+**Mu-xuanyuan.img** is the normal Mu-Silicium image with the **broken USB Driver** (will be fixed in the future)
+**SiliciumXNU_Xuanyuan.img** is a Mu-Silicium image with the **XNU LOADER** preloaded in the image that allows for booting HackiOS/HakiOS!
+
 
 ## What's in This Repository
 - `Platforms/Xiaomi/xuanyuanPkg/` — Platform DSC, FDF, build script, libraries, and device definitions
