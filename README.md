@@ -19,6 +19,14 @@ Work-in-progress [Mu-Silicium](https://github.com/Project-Silicium/Mu-Silicium) 
 
 <img src="boot.png" alt="Xiaomi 15 Ultra booting Project Silicium UEFI" width="350">
 
+## Testing
+
+Boot the release image temporarily via fastboot (does **not** overwrite your boot partition):
+
+```bash
+fastboot boot Mu-xuanyuan.img
+
+
 ## Repository Structure
 
 * `Platforms/Xiaomi/xuanyuanPkg/` — Platform DSC, FDF, build script, libraries, and device definitions
