@@ -25,7 +25,7 @@ Boot the release image temporarily via fastboot (does **not** overwrite your boo
 
 ```bash
 fastboot boot Mu-xuanyuan.img
-
+```
 
 ## Repository Structure
 
