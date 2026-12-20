@@ -17,6 +17,8 @@ Work-in-progress [Mu-Silicium](https://github.com/Project-Silicium/Mu-Silicium) 
 * **External USB Booting:** Testing a GPT + FAT32 USB drive with `\EFI\BOOT\BOOTAA64.EFI` (ARM64 WinPE and Alpine `bootaa64.efi`) briefly goes to a black screen and returns to the boot menu.
 * **Needs Investigation:** `sm8750` display/GOP handoff, memory map / DT / ACPI setup, and USB host/storage behavior during external EFI execution.
 
+<img src="boot.png" alt="Xiaomi 15 Ultra booting Project Silicium UEFI" width="350">
+
 ## Repository Structure
 
 * `Platforms/Xiaomi/xuanyuanPkg/` — Platform DSC, FDF, build script, libraries, and device definitions
@@ -26,9 +28,6 @@ Work-in-progress [Mu-Silicium](https://github.com/Project-Silicium/Mu-Silicium) 
 * `patches/Mu_Basecore.patch` — `Mu_Basecore` submodule `git diff`
 * `meta/COMMIT.txt` — Base `Mu-Silicium` commit hash (`8c9db110c7676e63c0ced63fe86815028ad84793`)
 * `meta/submodules.txt` — Recursive submodule status at build time
-
-<img src="boot.png" alt="Xiaomi 15 Ultra booting Project Silicium UEFI" width="350">
-
 
 ## Related Projects
 
