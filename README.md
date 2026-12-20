@@ -27,6 +27,9 @@ Work-in-progress [Mu-Silicium](https://github.com/Project-Silicium/Mu-Silicium) 
 * `meta/COMMIT.txt` — Base `Mu-Silicium` commit hash (`8c9db110c7676e63c0ced63fe86815028ad84793`)
 * `meta/submodules.txt` — Recursive submodule status at build time
 
+![Xiaomi 15 Ultra booting Project Silicium UEFI](boot.png)
+
+
 ## Related Projects
 
 * [`hakios-xuanyuan`](https://github.com/Lasar105ch/hakios-xuanyuan) — Companion RAM-only XNU / iOS userland bring-up on `xuanyuan`
